@@ -112,7 +112,7 @@ function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24">
         <div>
           <h1 className={`${heading} text-5xl leading-[1.05] md:text-7xl`}>
-            Homes and buildings, finished on the date we promised.
+            Offices, Homes and buildings, finished on the date we promised.
           </h1>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-[#ECEBE7]/80">
             {BRAND} has built houses, offices and civil works for 18 years. Fixed prices, weekly
